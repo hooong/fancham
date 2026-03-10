@@ -79,6 +79,7 @@ fancham/
 - 작업 단위는 `backend/docs/tasks.md`, `frontend/docs/tasks.md`, `infra/docs/tasks.md`에 정의된 커밋 단위를 따른다.
 - 각 커밋 단위의 작업이 완료되면 즉시 커밋한다. 여러 단위를 묶어서 커밋하지 않는다.
 - 커밋 메시지는 tasks.md에 명시된 커밋 메시지를 그대로 사용한다.
+- 커밋 메시지에 `Co-Authored-By` 등 AI 관련 내용을 절대 포함하지 않는다.
 - 커밋 전 lint와 테스트가 모두 통과해야 한다. 둘 중 하나라도 실패하면 커밋하지 않는다.
 
 ### 커밋 전 체크리스트
