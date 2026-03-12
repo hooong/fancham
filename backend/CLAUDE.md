@@ -2,6 +2,8 @@
 
 FastAPI + Python 백엔드. 루트 컨텍스트는 `../CLAUDE.md` 참조.
 
+**API 응답 포맷 & 에러 코드 규약: `../docs/API_CONVENTIONS.md` 필수 참조.**
+
 ## 실행
 
 ```bash

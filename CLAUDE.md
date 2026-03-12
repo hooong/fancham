@@ -7,6 +7,8 @@ F1 그랑프리 순위를 예측하고 팬들끼리 경쟁하는 예측 리그 �
 - `docs/PRD.md` — 기능 정의, 데이터 모델, 개발 우선순위
 - `docs/WIREFRAME.md` — 화면 설계서 (ASCII 와이어프레임)
 - `docs/SCORE_SIMULATION.md` — 점수 시스템 시뮬레이션 결과 및 밸런스 분석
+- `docs/API_CONVENTIONS.md` — API 응답 포맷 & 에러 코드 규약
+- `docs/API_FLOWS.md` — MVP 유저 스토리별 API 호출 흐름
 
 ## 모노레포 구조
 
